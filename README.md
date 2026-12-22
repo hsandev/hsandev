@@ -10,10 +10,10 @@ Security: CTFs (pwn, reverse engineering) · Ghidra, gdb, pwntools
 Tools: Linux, Git, Docker, Claude Code
 
 **Problem solving**  
-Advent of Code: [2024](https://github.com/hsan-gg/aoc-2024) · [2026](https://github.com/hsan-gg/aoc-2026)  
-[CSES problem set](https://github.com/hsan-gg/cses-solutions) · [Project Euler](https://projecteuler.net/progress=hsan)
+Advent of Code: [2024](https://github.com/hsandev/aoc-2024) · [2026](https://github.com/hsandev/aoc-2026)  
+[CSES problem set](https://github.com/hsandev/cses-solutions) · [Project Euler](https://projecteuler.net/progress=hsan)
 
 **Achievements**  
 🥇 **1st place, Brain Layer – City Brain Convergence Challenge**, TSYP 14 (IEEE Computer Society, Dec 2026)  
 🥈 **2nd place, Green Hackathon**, Swedish-Tunisian Games and Innovation Days (Embassy of Sweden in Tunisia, Nov 2026)  
-Project: [TRASH PANIC!](https://github.com/hsan-gg/trash-panic)
+Project: [TRASH PANIC!](https://github.com/hsandev/trash-panic)
