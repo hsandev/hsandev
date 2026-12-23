@@ -1,5 +1,5 @@
 ### Hsan Ghorbel
-Telecommunications Engineering · Software Development · Cybersecurity · [LinkedIn](https://www.linkedin.com/in/hsan-ghorbel-847038287/)
+Telecommunications Engineering · Computer Science · Cybersecurity · [Website](https://hsandev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hsan-ghorbel-847038287/)
 
 **About**  
 Telecommunications engineering student at Sup'Com, interested in low-level software and security.
@@ -15,5 +15,4 @@ Advent of Code: [2024](https://github.com/hsandev/aoc-2024) · [2026](https://gi
 
 **Achievements**  
 🥇 **1st place, Brain Layer – City Brain Convergence Challenge**, TSYP 14 (IEEE Computer Society, Dec 2026)  
-🥈 **2nd place, Green Hackathon**, Swedish-Tunisian Games and Innovation Days (Embassy of Sweden in Tunisia, Nov 2026)  
-Project: [TRASH PANIC!](https://github.com/hsandev/trash-panic)
+🥈 **2nd place, Green Hackathon**, with [TRASH PANIC!](https://github.com/hsandev/trash-panic), Swedish-Tunisian Games and Innovation Days (Embassy of Sweden in Tunisia, Nov 2026)
